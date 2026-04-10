@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <a href="{% url 'logout' %}" id="logout">Logout</a>
+        <h1>Select an Option</h1>
+        <p>User : {{request.user}}</p>
+        <div id="Book_ticket">
+            <a href="{% url 'book_ticket' %}"><img src="https://i.pinimg.com/1200x/68/e8/c2/68e8c233fdc4b5904f734c09a6dc088e.jpg" alt=""></a>
+            <h2>Book Ticket</h2>
+        </div>
+        <div id="Book_ticket">
+            <a href="{% url 'qr_scanner' %}"><img src="https://i.pinimg.com/1200x/05/bf/0b/05bf0bfffaa2f45b682f1726c17cd794.jpg" alt=""></a>
+            <h2>Scan QR Code</h2>
+        </div>
+</body>
+</html>
